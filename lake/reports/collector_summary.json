@@ -6,17 +6,17 @@
   "source_status_csv": "/home/runner/work/eth-dashboard/eth-dashboard/lake/reports/collector_source_status.csv",
   "data_quality_audit_json": "/home/runner/work/eth-dashboard/eth-dashboard/lake/reports/collector_data_quality_audit.json",
   "learning_exclusion_report_csv": "/home/runner/work/eth-dashboard/eth-dashboard/lake/reports/collector_learning_exclusion_report.csv",
-  "raw_rows": 3307,
+  "raw_rows": 3308,
   "column_count": 178,
   "start": "2017-11-09 00:00:00",
-  "end": "2026-11-28 00:00:00",
+  "end": "2026-11-29 00:00:00",
   "day_boundary_tz": "Asia/Seoul",
-  "refresh_window_start": "2026-10-15 00:00:00",
-  "refresh_window_end": "2026-11-29 00:00:00",
+  "refresh_window_start": "2026-10-16 00:00:00",
+  "refresh_window_end": "2026-11-30 00:00:00",
   "recent_refresh_days": 45,
   "max_stale_age_days": 30,
   "manual_feature_file_count": 2,
-  "stale_vendor_column_count": 26,
+  "stale_vendor_column_count": 17,
   "stale_vendor_columns": [
     "external_bybit_eth_free_features_bybit_eth_funding_rate_last",
     "external_bybit_eth_free_features_bybit_eth_funding_rate_mean",
@@ -34,16 +34,7 @@
     "external_bybit_eth_free_features_bybit_eth_premium_index_ohlc_mean",
     "external_bybit_eth_free_features_bybit_eth_premium_index_open",
     "external_bybit_eth_free_features_bybit_eth_premium_index_mean_7d",
-    "external_bybit_eth_free_features_bybit_eth_premium_z30",
-    "binance_eth_basis_basis",
-    "binance_eth_basis_basisrate",
-    "binance_eth_basis_futuresprice",
-    "binance_eth_basis_indexprice",
-    "binance_eth_funding_rate_mean",
-    "binance_eth_mark_price_last",
-    "binance_eth_oi_cmccirculatingsupply",
-    "binance_eth_oi_sumopeninterest",
-    "binance_eth_oi_sumopeninterestvalue"
+    "external_bybit_eth_free_features_bybit_eth_premium_z30"
   ],
   "macro_selection_readiness": {
     "status": "ok",
@@ -63,14 +54,14 @@
         "column": "eth_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 1645.990966796875
+        "latest_value": 1654.6524658203125
       },
       {
         "column_group": "market_context",
         "column": "btc_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 59321.421875
+        "latest_value": 59959.484375
       },
       {
         "column_group": "market_context",
@@ -91,7 +82,7 @@
         "column": "dxy_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 104.01000213623048
+        "latest_value": 104.10600280761719
       },
       {
         "column_group": "market_context",
@@ -140,7 +131,7 @@
         "column": "sentiment_fear_greed",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 10.0
+        "latest_value": 11.0
       },
       {
         "column_group": "network_activity",
@@ -159,15 +150,15 @@
     ]
   },
   "data_quality_audit": {
-    "generated_at": "2026-11-29T10:54:36.254255+00:00",
-    "dataset_end": "2026-11-28 00:00:00",
-    "row_count": 3307,
+    "generated_at": "2026-11-30T08:57:04.563561+00:00",
+    "dataset_end": "2026-11-29 00:00:00",
+    "row_count": 3308,
     "column_count": 178,
     "source_status_counts": {
       "ok": 17,
+      "error": 5,
       "skipped": 4,
-      "warning": 4,
-      "error": 2
+      "warning": 1
     },
     "source_errors": [
       {
@@ -181,30 +172,30 @@
       },
       {
         "source": "binance_funding_history",
-        "status": "warning",
-        "rows": 1,
-        "columns": 2,
-        "start": "2026-10-15 00:00:00",
-        "end": "2026-10-15 00:00:00",
-        "note": "live_fetch_failed_using_cached_data: HTTP Error 451: "
+        "status": "error",
+        "rows": 0,
+        "columns": 0,
+        "start": "",
+        "end": "",
+        "note": "HTTP Error 451: "
       },
       {
         "source": "binance_open_interest_hist",
-        "status": "warning",
-        "rows": 1,
-        "columns": 4,
-        "start": "2026-10-15 00:00:00",
-        "end": "2026-10-15 00:00:00",
-        "note": "Exchange exposes recent history only | live_fetch_failed_using_cached_data: HTTP Error 451: "
+        "status": "error",
+        "rows": 0,
+        "columns": 0,
+        "start": "",
+        "end": "",
+        "note": "HTTP Error 451: "
       },
       {
         "source": "binance_basis",
-        "status": "warning",
-        "rows": 1,
-        "columns": 7,
-        "start": "2026-10-15 00:00:00",
-        "end": "2026-10-15 00:00:00",
-        "note": "Exchange exposes recent history only | live_fetch_failed_using_cached_data: HTTP Error 451: "
+        "status": "error",
+        "rows": 0,
+        "columns": 0,
+        "start": "",
+        "end": "",
+        "note": "HTTP Error 451: "
       },
       {
         "source": "binance_taker_buy_sell_volume",
@@ -218,16 +209,16 @@
       {
         "source": "freshness_guardrail",
         "status": "warning",
-        "rows": 3307,
-        "columns": 26,
+        "rows": 3308,
+        "columns": 17,
         "start": "2017-11-09 00:00:00",
-        "end": "2026-11-28 00:00:00",
-        "note": "nulled_stale_vendor_columns=26 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
+        "end": "2026-11-29 00:00:00",
+        "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
       }
     ],
-    "short_history_vendor_column_count": 15,
+    "short_history_vendor_column_count": 6,
     "learning_exclusion_column_count": 60,
-    "stale_vendor_column_count": 26,
+    "stale_vendor_column_count": 17,
     "tail_event_readiness": "partial",
     "group_summary": [
       {
@@ -237,34 +228,34 @@
         "coverage_ratio": 1.0,
         "ready_column_count": 35,
         "latest_age_days_max": 0,
-        "history_span_days_max": 3306
+        "history_span_days_max": 3307
       },
       {
         "group": "macro_liquidity_credit",
         "status": "ok",
         "column_count": 21,
-        "coverage_ratio": 0.7262228749982,
+        "coverage_ratio": 0.7262624517763575,
         "ready_column_count": 18,
-        "latest_age_days_max": 13,
-        "history_span_days_max": 3144
+        "latest_age_days_max": 14,
+        "history_span_days_max": 3145
       },
       {
         "group": "crypto_native",
         "status": "ok",
         "column_count": 31,
-        "coverage_ratio": 0.25057307568500825,
+        "coverage_ratio": 0.25073136482427744,
         "ready_column_count": 18,
-        "latest_age_days_max": 19,
-        "history_span_days_max": 3306
+        "latest_age_days_max": 20,
+        "history_span_days_max": 3307
       },
       {
         "group": "derivatives_tail",
         "status": "weak",
         "column_count": 34,
-        "coverage_ratio": 0.01785873103399207,
+        "coverage_ratio": 0.018013372217085138,
         "ready_column_count": 0,
         "latest_age_days_max": 0,
-        "history_span_days_max": 255
+        "history_span_days_max": 256
       },
       {
         "group": "onchain_activity",
@@ -338,10 +329,10 @@
         "column": "binance_eth_basis_basis",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -349,10 +340,10 @@
         "column": "binance_eth_basis_basisrate",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -371,10 +362,10 @@
         "column": "binance_eth_basis_futuresprice",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -382,10 +373,10 @@
         "column": "binance_eth_basis_indexprice",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -404,10 +395,10 @@
         "column": "binance_eth_funding_rate_mean",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -415,10 +406,10 @@
         "column": "binance_eth_mark_price_last",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -426,10 +417,10 @@
         "column": "binance_eth_oi_cmccirculatingsupply",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -437,10 +428,10 @@
         "column": "binance_eth_oi_sumopeninterest",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -448,10 +439,10 @@
         "column": "binance_eth_oi_sumopeninterestvalue",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
         "non_null_rows": 0,
-        "history_span_days": 0.0,
-        "latest_age_days": 44.0,
+        "history_span_days": null,
+        "latest_age_days": null,
         "rows_until_min": 99,
         "days_until_90d": 90
       },
@@ -528,7 +519,7 @@
         "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
         "non_null_rows": 0,
         "history_span_days": 2185.0,
-        "latest_age_days": 43.0,
+        "latest_age_days": 44.0,
         "rows_until_min": 99,
         "days_until_90d": 0
       },
@@ -539,7 +530,7 @@
         "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
         "non_null_rows": 0,
         "history_span_days": 2185.0,
-        "latest_age_days": 43.0,
+        "latest_age_days": 44.0,
         "rows_until_min": 99,
         "days_until_90d": 0
       }
@@ -547,19 +538,19 @@
     "recommendations": [
       "Backfill at least 6-12 months of ETH funding, open interest, basis, liquidations, options IV, and skew data (Coin Metrics/Kaiko/Amberdata-class archives if free exchange endpoints are too short).",
       "Add durable on-chain activity/history sources: active addresses, transfer volume, exchange flows, fees, realized price, and stablecoin liquidity (Glassnode/Coin Metrics/DefiLlama-class sources).",
-      "15 vendor columns are too short for fold training; keep collecting but do not rely on them yet.",
+      "6 vendor columns are too short for fold training; keep collecting but do not rely on them yet.",
       "60 collected vendor columns are currently unlikely to survive training coverage filters; review collector_learning_exclusion_report.csv for exact columns and reasons.",
-      "26 vendor columns are stale beyond 30 days."
+      "17 vendor columns are stale beyond 30 days."
     ]
   },
   "sources": [
     {
       "source": "market_ohlcv_yfinance",
       "status": "ok",
-      "rows": 3308,
+      "rows": 3309,
       "columns": 55,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -574,46 +565,46 @@
     {
       "source": "fred_macro",
       "status": "ok",
-      "rows": 123,
+      "rows": 124,
       "columns": 20,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "sentiment_fear_greed",
       "status": "ok",
-      "rows": 123,
+      "rows": 124,
       "columns": 2,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "defillama_stablecoins",
       "status": "ok",
-      "rows": 3288,
+      "rows": 3289,
       "columns": 2,
       "start": "2017-11-29 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "defillama_chain_tvl",
       "status": "ok",
-      "rows": 3351,
+      "rows": 3352,
       "columns": 1,
       "start": "2017-09-27 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "defillama_dex_volume",
       "status": "ok",
-      "rows": 2950,
+      "rows": 2951,
       "columns": 1,
       "start": "2018-11-02 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -628,46 +619,46 @@
     {
       "source": "coingecko_eth",
       "status": "ok",
-      "rows": 123,
+      "rows": 124,
       "columns": 3,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "coingecko_btc",
       "status": "ok",
-      "rows": 123,
+      "rows": 124,
       "columns": 3,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "coingecko_sol",
       "status": "ok",
-      "rows": 123,
+      "rows": 124,
       "columns": 3,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "coingecko_bnb",
       "status": "ok",
-      "rows": 123,
+      "rows": 124,
       "columns": 3,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
       "source": "coingecko_global_snapshot",
       "status": "ok",
-      "rows": 78,
+      "rows": 79,
       "columns": 6,
       "start": "2026-09-13 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -690,30 +681,30 @@
     },
     {
       "source": "binance_funding_history",
-      "status": "warning",
-      "rows": 1,
-      "columns": 2,
-      "start": "2026-10-15 00:00:00",
-      "end": "2026-10-15 00:00:00",
-      "note": "live_fetch_failed_using_cached_data: HTTP Error 451: "
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 451: "
     },
     {
       "source": "binance_open_interest_hist",
-      "status": "warning",
-      "rows": 1,
-      "columns": 4,
-      "start": "2026-10-15 00:00:00",
-      "end": "2026-10-15 00:00:00",
-      "note": "Exchange exposes recent history only | live_fetch_failed_using_cached_data: HTTP Error 451: "
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 451: "
     },
     {
       "source": "binance_basis",
-      "status": "warning",
-      "rows": 1,
-      "columns": 7,
-      "start": "2026-10-15 00:00:00",
-      "end": "2026-10-15 00:00:00",
-      "note": "Exchange exposes recent history only | live_fetch_failed_using_cached_data: HTTP Error 451: "
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 451: "
     },
     {
       "source": "binance_taker_buy_sell_volume",
@@ -729,8 +720,8 @@
       "status": "ok",
       "rows": 17,
       "columns": 1,
-      "start": "2026-11-13 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "start": "2026-11-14 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -738,8 +729,8 @@
       "status": "ok",
       "rows": 32,
       "columns": 4,
-      "start": "2026-10-29 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "start": "2026-10-30 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -747,8 +738,8 @@
       "status": "ok",
       "rows": 1,
       "columns": 6,
-      "start": "2026-11-29 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "start": "2026-11-30 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -756,8 +747,8 @@
       "status": "ok",
       "rows": 1,
       "columns": 7,
-      "start": "2026-11-29 00:00:00",
-      "end": "2026-11-29 00:00:00",
+      "start": "2026-11-30 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "note": ""
     },
     {
@@ -781,19 +772,19 @@
     {
       "source": "freshness_guardrail",
       "status": "warning",
-      "rows": 3307,
-      "columns": 26,
+      "rows": 3308,
+      "columns": 17,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-11-28 00:00:00",
-      "note": "nulled_stale_vendor_columns=26 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
+      "end": "2026-11-29 00:00:00",
+      "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
     },
     {
       "source": "macro_selection_readiness",
       "status": "ok",
-      "rows": 3307,
+      "rows": 3308,
       "columns": 12,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-11-28 00:00:00",
+      "end": "2026-11-29 00:00:00",
       "note": "ready_columns=12/14 | ready_ratio=0.86 | market_context_ready=1 | missing=artemis_stablecoin_total_supply,artemis_non_sybil_users"
     }
   ]
