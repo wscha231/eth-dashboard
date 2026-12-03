@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T21:59:52.526351+00:00",
-  "dataset_end": "2026-12-01 00:00:00",
-  "row_count": 3310,
+  "generated_at": "2026-12-03T01:00:00.295425+00:00",
+  "dataset_end": "2026-12-02 00:00:00",
+  "row_count": 3311,
   "column_count": 178,
   "source_status_counts": {
     "ok": 17,
@@ -58,15 +58,15 @@
     {
       "source": "freshness_guardrail",
       "status": "warning",
-      "rows": 3310,
+      "rows": 3311,
       "columns": 17,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-12-01 00:00:00",
+      "end": "2026-12-02 00:00:00",
       "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
     }
   ],
   "short_history_vendor_column_count": 6,
-  "learning_exclusion_column_count": 60,
+  "learning_exclusion_column_count": 54,
   "stale_vendor_column_count": 17,
   "tail_event_readiness": "partial",
   "group_summary": [
@@ -77,34 +77,34 @@
       "coverage_ratio": 1.0,
       "ready_column_count": 35,
       "latest_age_days_max": 0,
-      "history_span_days_max": 3309
+      "history_span_days_max": 3310
     },
     {
       "group": "macro_liquidity_credit",
       "status": "ok",
       "column_count": 21,
-      "coverage_ratio": 0.7263415335922888,
+      "coverage_ratio": 0.7263810386733974,
       "ready_column_count": 18,
-      "latest_age_days_max": 16,
-      "history_span_days_max": 3147
+      "latest_age_days_max": 17,
+      "history_span_days_max": 3148
     },
     {
       "group": "crypto_native",
       "status": "ok",
       "column_count": 31,
-      "coverage_ratio": 0.2510476561738621,
+      "coverage_ratio": 0.25120565855749666,
       "ready_column_count": 18,
-      "latest_age_days_max": 20,
-      "history_span_days_max": 3309
+      "latest_age_days_max": 21,
+      "history_span_days_max": 3310
     },
     {
       "group": "derivatives_tail",
       "status": "weak",
       "column_count": 34,
-      "coverage_ratio": 0.0182068597831882,
+      "coverage_ratio": 0.018245776111713186,
       "ready_column_count": 0,
-      "latest_age_days_max": 1,
-      "history_span_days_max": 258
+      "latest_age_days_max": 2,
+      "history_span_days_max": 259
     },
     {
       "group": "onchain_activity",
@@ -140,11 +140,6 @@
       "column_group": "deribit_derivatives",
       "learning_status": "low_coverage",
       "column_count": 13
-    },
-    {
-      "column_group": "coingecko",
-      "learning_status": "low_coverage",
-      "column_count": 6
     },
     {
       "column_group": "coingecko",
@@ -368,7 +363,7 @@
       "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
       "non_null_rows": 0,
       "history_span_days": 2185.0,
-      "latest_age_days": 46.0,
+      "latest_age_days": 47.0,
       "rows_until_min": 99,
       "days_until_90d": 0
     },
@@ -379,7 +374,7 @@
       "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
       "non_null_rows": 0,
       "history_span_days": 2185.0,
-      "latest_age_days": 46.0,
+      "latest_age_days": 47.0,
       "rows_until_min": 99,
       "days_until_90d": 0
     }
@@ -388,7 +383,7 @@
     "Backfill at least 6-12 months of ETH funding, open interest, basis, liquidations, options IV, and skew data (Coin Metrics/Kaiko/Amberdata-class archives if free exchange endpoints are too short).",
     "Add durable on-chain activity/history sources: active addresses, transfer volume, exchange flows, fees, realized price, and stablecoin liquidity (Glassnode/Coin Metrics/DefiLlama-class sources).",
     "6 vendor columns are too short for fold training; keep collecting but do not rely on them yet.",
-    "60 collected vendor columns are currently unlikely to survive training coverage filters; review collector_learning_exclusion_report.csv for exact columns and reasons.",
+    "54 collected vendor columns are currently unlikely to survive training coverage filters; review collector_learning_exclusion_report.csv for exact columns and reasons.",
     "17 vendor columns are stale beyond 30 days."
   ]
 }
