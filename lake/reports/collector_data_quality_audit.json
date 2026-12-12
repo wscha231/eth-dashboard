@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:03:08.535744+00:00",
+  "generated_at": "2026-12-12T17:16:21.865633+00:00",
   "dataset_end": "2026-12-11 00:00:00",
   "row_count": 3320,
   "column_count": 178,
@@ -59,13 +59,13 @@
       "source": "freshness_guardrail",
       "status": "warning",
       "rows": 3320,
-      "columns": 23,
+      "columns": 17,
       "start": "2017-11-09 00:00:00",
       "end": "2026-12-11 00:00:00",
-      "note": "nulled_stale_vendor_columns=23 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
+      "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
     }
   ],
-  "short_history_vendor_column_count": 6,
+  "short_history_vendor_column_count": 0,
   "learning_exclusion_column_count": 41,
   "stale_vendor_column_count": 17,
   "tail_event_readiness": "partial",
@@ -325,54 +325,53 @@
       "days_until_90d": 90
     },
     {
-      "column": "cg_defi_top_coin_name",
-      "column_group": "coingecko",
-      "learning_status": "empty",
-      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
-      "non_null_rows": 0,
-      "history_span_days": null,
-      "latest_age_days": null,
-      "rows_until_min": 99,
-      "days_until_90d": 90
-    },
-    {
-      "column": "fred_m2_money_supply",
-      "column_group": "fred_macro",
-      "learning_status": "empty",
-      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
-      "non_null_rows": 0,
-      "history_span_days": null,
-      "latest_age_days": null,
-      "rows_until_min": 99,
-      "days_until_90d": 90
-    },
-    {
       "column": "cg_defi_defi_dominance",
       "column_group": "coingecko",
       "learning_status": "empty",
-      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
       "non_null_rows": 0,
-      "history_span_days": 58.0,
-      "latest_age_days": 30.0,
+      "history_span_days": null,
+      "latest_age_days": null,
       "rows_until_min": 99,
-      "days_until_90d": 32
+      "days_until_90d": 90
     },
     {
       "column": "cg_defi_defi_market_cap",
       "column_group": "coingecko",
       "learning_status": "empty",
-      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation;stale>=30d",
+      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
       "non_null_rows": 0,
-      "history_span_days": 58.0,
-      "latest_age_days": 30.0,
+      "history_span_days": null,
+      "latest_age_days": null,
       "rows_until_min": 99,
-      "days_until_90d": 32
+      "days_until_90d": 90
+    },
+    {
+      "column": "cg_defi_defi_to_eth_ratio",
+      "column_group": "coingecko",
+      "learning_status": "empty",
+      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+      "non_null_rows": 0,
+      "history_span_days": null,
+      "latest_age_days": null,
+      "rows_until_min": 99,
+      "days_until_90d": 90
+    },
+    {
+      "column": "cg_defi_eth_market_cap",
+      "column_group": "coingecko",
+      "learning_status": "empty",
+      "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+      "non_null_rows": 0,
+      "history_span_days": null,
+      "latest_age_days": null,
+      "rows_until_min": 99,
+      "days_until_90d": 90
     }
   ],
   "recommendations": [
     "Backfill at least 6-12 months of ETH funding, open interest, basis, liquidations, options IV, and skew data (Coin Metrics/Kaiko/Amberdata-class archives if free exchange endpoints are too short).",
     "Add durable on-chain activity/history sources: active addresses, transfer volume, exchange flows, fees, realized price, and stablecoin liquidity (Glassnode/Coin Metrics/DefiLlama-class sources).",
-    "6 vendor columns are too short for fold training; keep collecting but do not rely on them yet.",
     "41 collected vendor columns are currently unlikely to survive training coverage filters; review collector_learning_exclusion_report.csv for exact columns and reasons.",
     "17 vendor columns are stale beyond 30 days."
   ]
