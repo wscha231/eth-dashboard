@@ -1,15 +1,24 @@
 {
-  "generated_at": "2026-12-13T16:34:10.634816+00:00",
-  "dataset_end": "2026-12-12 00:00:00",
-  "row_count": 3321,
+  "generated_at": "2026-12-14T14:50:20.437258+00:00",
+  "dataset_end": "2026-12-13 00:00:00",
+  "row_count": 3322,
   "column_count": 178,
   "source_status_counts": {
-    "ok": 18,
+    "ok": 17,
+    "error": 5,
     "skipped": 4,
-    "error": 4,
     "warning": 1
   },
   "source_errors": [
+    {
+      "source": "coingecko_defi_snapshot",
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 429: Too Many Requests"
+    },
     {
       "source": "binance_funding_history",
       "status": "error",
@@ -49,10 +58,10 @@
     {
       "source": "freshness_guardrail",
       "status": "warning",
-      "rows": 3321,
+      "rows": 3322,
       "columns": 17,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-12-12 00:00:00",
+      "end": "2026-12-13 00:00:00",
       "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
     }
   ],
@@ -68,34 +77,34 @@
       "coverage_ratio": 1.0,
       "ready_column_count": 35,
       "latest_age_days_max": 0,
-      "history_span_days_max": 3320
+      "history_span_days_max": 3321
     },
     {
       "group": "macro_liquidity_credit",
       "status": "ok",
       "column_count": 21,
-      "coverage_ratio": 0.7275490744325432,
+      "coverage_ratio": 0.7276167541068204,
       "ready_column_count": 18,
       "latest_age_days_max": 0,
-      "history_span_days_max": 3158
+      "history_span_days_max": 3159
     },
     {
       "group": "crypto_native",
       "status": "ok",
       "column_count": 31,
-      "coverage_ratio": 0.2528387291041369,
+      "coverage_ratio": 0.25299566914606436,
       "ready_column_count": 18,
-      "latest_age_days_max": 10,
-      "history_span_days_max": 3320
+      "latest_age_days_max": 11,
+      "history_span_days_max": 3321
     },
     {
       "group": "derivatives_tail",
       "status": "weak",
       "column_count": 34,
-      "coverage_ratio": 0.01955470535097508,
+      "coverage_ratio": 0.01970818429719871,
       "ready_column_count": 0,
-      "latest_age_days_max": 2,
-      "history_span_days_max": 269
+      "latest_age_days_max": 0,
+      "history_span_days_max": 270
     },
     {
       "group": "onchain_activity",
@@ -349,7 +358,7 @@
       "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
       "non_null_rows": 0,
       "history_span_days": 2185.0,
-      "latest_age_days": 57.0,
+      "latest_age_days": 58.0,
       "rows_until_min": 99,
       "days_until_90d": 0
     },
@@ -360,7 +369,7 @@
       "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
       "non_null_rows": 0,
       "history_span_days": 2185.0,
-      "latest_age_days": 57.0,
+      "latest_age_days": 58.0,
       "rows_until_min": 99,
       "days_until_90d": 0
     }
