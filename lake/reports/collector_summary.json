@@ -6,13 +6,13 @@
   "source_status_csv": "/home/runner/work/eth-dashboard/eth-dashboard/lake/reports/collector_source_status.csv",
   "data_quality_audit_json": "/home/runner/work/eth-dashboard/eth-dashboard/lake/reports/collector_data_quality_audit.json",
   "learning_exclusion_report_csv": "/home/runner/work/eth-dashboard/eth-dashboard/lake/reports/collector_learning_exclusion_report.csv",
-  "raw_rows": 3333,
+  "raw_rows": 3334,
   "column_count": 178,
   "start": "2017-11-09 00:00:00",
-  "end": "2026-12-24 00:00:00",
+  "end": "2026-12-25 00:00:00",
   "day_boundary_tz": "Asia/Seoul",
-  "refresh_window_start": "2026-11-10 00:00:00",
-  "refresh_window_end": "2026-12-25 00:00:00",
+  "refresh_window_start": "2026-11-11 00:00:00",
+  "refresh_window_end": "2026-12-26 00:00:00",
   "recent_refresh_days": 45,
   "max_stale_age_days": 30,
   "manual_feature_file_count": 2,
@@ -54,14 +54,14 @@
         "column": "eth_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 1559.9957275390625
+        "latest_value": 1587.5999755859375
       },
       {
         "column_group": "market_context",
         "column": "btc_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 49187.49609375
+        "latest_value": 49860.25
       },
       {
         "column_group": "market_context",
@@ -82,14 +82,14 @@
         "column": "dxy_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 106.05999755859375
+        "latest_value": 106.05999755859376
       },
       {
         "column_group": "market_context",
         "column": "tnx_close",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 5.0279998779296875
+        "latest_value": 5.027999877929688
       },
       {
         "column_group": "market_context",
@@ -131,7 +131,7 @@
         "column": "sentiment_fear_greed",
         "status": "ready",
         "latest_age_days": 0.0,
-        "latest_value": 13.0
+        "latest_value": 15.0
       },
       {
         "column_group": "network_activity",
@@ -150,17 +150,44 @@
     ]
   },
   "data_quality_audit": {
-    "generated_at": "2026-12-25T09:26:03.066102+00:00",
-    "dataset_end": "2026-12-24 00:00:00",
-    "row_count": 3333,
+    "generated_at": "2026-12-26T06:34:31.648122+00:00",
+    "dataset_end": "2026-12-25 00:00:00",
+    "row_count": 3334,
     "column_count": 178,
     "source_status_counts": {
-      "ok": 17,
-      "error": 5,
+      "ok": 14,
+      "error": 8,
       "skipped": 4,
       "warning": 1
     },
     "source_errors": [
+      {
+        "source": "coingecko_sol",
+        "status": "error",
+        "rows": 0,
+        "columns": 0,
+        "start": "",
+        "end": "",
+        "note": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "source": "coingecko_bnb",
+        "status": "error",
+        "rows": 0,
+        "columns": 0,
+        "start": "",
+        "end": "",
+        "note": "HTTP Error 429: Too Many Requests"
+      },
+      {
+        "source": "coingecko_global_snapshot",
+        "status": "error",
+        "rows": 0,
+        "columns": 0,
+        "start": "",
+        "end": "",
+        "note": "HTTP Error 429: Too Many Requests"
+      },
       {
         "source": "coingecko_defi_snapshot",
         "status": "error",
@@ -209,10 +236,10 @@
       {
         "source": "freshness_guardrail",
         "status": "warning",
-        "rows": 3333,
+        "rows": 3334,
         "columns": 17,
         "start": "2017-11-09 00:00:00",
-        "end": "2026-12-24 00:00:00",
+        "end": "2026-12-25 00:00:00",
         "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
       }
     ],
@@ -228,34 +255,34 @@
         "coverage_ratio": 1.0,
         "ready_column_count": 35,
         "latest_age_days_max": 0,
-        "history_span_days_max": 3332
+        "history_span_days_max": 3333
       },
       {
         "group": "macro_liquidity_credit",
         "status": "ok",
         "column_count": 21,
-        "coverage_ratio": 0.7281299558527281,
+        "coverage_ratio": 0.728168651983889,
         "ready_column_count": 18,
-        "latest_age_days_max": 8,
-        "history_span_days_max": 3170
+        "latest_age_days_max": 9,
+        "history_span_days_max": 3171
       },
       {
         "group": "crypto_native",
         "status": "ok",
         "column_count": 31,
-        "coverage_ratio": 0.25471579416006124,
+        "coverage_ratio": 0.25487160632389644,
         "ready_column_count": 18,
-        "latest_age_days_max": 22,
-        "history_span_days_max": 3332
+        "latest_age_days_max": 23,
+        "history_span_days_max": 3333
       },
       {
         "group": "derivatives_tail",
         "status": "weak",
         "column_count": 34,
-        "coverage_ratio": 0.02127565697746245,
+        "coverage_ratio": 0.02142806732771093,
         "ready_column_count": 0,
         "latest_age_days_max": 0,
-        "history_span_days_max": 281
+        "history_span_days_max": 282
       },
       {
         "group": "onchain_activity",
@@ -308,220 +335,220 @@
         "column": "binance_eth_basis_annualizedbasisrate",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_basis_basis",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_basis_basisrate",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_basis_contracttype",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_basis_futuresprice",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_basis_indexprice",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_basis_pair",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_funding_rate_mean",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_mark_price_last",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_oi_cmccirculatingsupply",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_oi_sumopeninterest",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_oi_sumopeninterestvalue",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_oi_symbol",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_taker_buy_sell_buysellratio",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_taker_buy_sell_buyvol",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "binance_eth_taker_buy_sell_sellvol",
         "column_group": "binance_derivatives",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "cg_defi_top_coin_name",
         "column_group": "coingecko",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "fred_m2_money_supply",
         "column_group": "fred_macro",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;short_history<60d;low_variation",
+        "exclusion_reasons": "empty;low_rows<100;short_history<60d;low_variation",
         "non_null_rows": 0,
         "history_span_days": null,
         "latest_age_days": null,
-        "rows_until_min": 99,
+        "rows_until_min": 100,
         "days_until_90d": 90
       },
       {
         "column": "external_bybit_eth_free_features_bybit_eth_funding_rate_last",
         "column_group": "manual_external",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<100;low_variation;stale>=30d",
         "non_null_rows": 0,
         "history_span_days": 2185.0,
-        "latest_age_days": 69.0,
-        "rows_until_min": 99,
+        "latest_age_days": 70.0,
+        "rows_until_min": 100,
         "days_until_90d": 0
       },
       {
         "column": "external_bybit_eth_free_features_bybit_eth_funding_rate_mean",
         "column_group": "manual_external",
         "learning_status": "empty",
-        "exclusion_reasons": "empty;low_rows<99;low_variation;stale>=30d",
+        "exclusion_reasons": "empty;low_rows<100;low_variation;stale>=30d",
         "non_null_rows": 0,
         "history_span_days": 2185.0,
-        "latest_age_days": 69.0,
-        "rows_until_min": 99,
+        "latest_age_days": 70.0,
+        "rows_until_min": 100,
         "days_until_90d": 0
       }
     ],
@@ -536,10 +563,10 @@
     {
       "source": "market_ohlcv_yfinance",
       "status": "ok",
-      "rows": 3334,
+      "rows": 3335,
       "columns": 55,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
@@ -554,46 +581,46 @@
     {
       "source": "fred_macro",
       "status": "ok",
-      "rows": 149,
+      "rows": 150,
       "columns": 20,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
       "source": "sentiment_fear_greed",
       "status": "ok",
-      "rows": 149,
+      "rows": 150,
       "columns": 2,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
       "source": "defillama_stablecoins",
       "status": "ok",
-      "rows": 3314,
+      "rows": 3315,
       "columns": 2,
       "start": "2017-11-29 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
       "source": "defillama_chain_tvl",
       "status": "ok",
-      "rows": 3377,
+      "rows": 3378,
       "columns": 1,
       "start": "2017-09-27 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
       "source": "defillama_dex_volume",
       "status": "ok",
-      "rows": 2976,
+      "rows": 2977,
       "columns": 1,
       "start": "2018-11-02 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
@@ -608,47 +635,47 @@
     {
       "source": "coingecko_eth",
       "status": "ok",
-      "rows": 149,
+      "rows": 150,
       "columns": 3,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
       "source": "coingecko_btc",
       "status": "ok",
-      "rows": 149,
+      "rows": 150,
       "columns": 3,
       "start": "2026-07-30 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
       "source": "coingecko_sol",
-      "status": "ok",
-      "rows": 149,
-      "columns": 3,
-      "start": "2026-07-30 00:00:00",
-      "end": "2026-12-25 00:00:00",
-      "note": ""
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "coingecko_bnb",
-      "status": "ok",
-      "rows": 149,
-      "columns": 3,
-      "start": "2026-07-30 00:00:00",
-      "end": "2026-12-25 00:00:00",
-      "note": ""
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "coingecko_global_snapshot",
-      "status": "ok",
-      "rows": 103,
-      "columns": 6,
-      "start": "2026-09-13 00:00:00",
-      "end": "2026-12-25 00:00:00",
-      "note": ""
+      "status": "error",
+      "rows": 0,
+      "columns": 0,
+      "start": "",
+      "end": "",
+      "note": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "coingecko_defi_snapshot",
@@ -709,8 +736,8 @@
       "status": "ok",
       "rows": 17,
       "columns": 1,
-      "start": "2026-12-09 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "start": "2026-12-10 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
@@ -718,8 +745,8 @@
       "status": "ok",
       "rows": 32,
       "columns": 4,
-      "start": "2026-11-24 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "start": "2026-11-25 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
@@ -727,8 +754,8 @@
       "status": "ok",
       "rows": 1,
       "columns": 6,
-      "start": "2026-12-25 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "start": "2026-12-26 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
@@ -736,8 +763,8 @@
       "status": "ok",
       "rows": 1,
       "columns": 7,
-      "start": "2026-12-25 00:00:00",
-      "end": "2026-12-25 00:00:00",
+      "start": "2026-12-26 00:00:00",
+      "end": "2026-12-26 00:00:00",
       "note": ""
     },
     {
@@ -761,19 +788,19 @@
     {
       "source": "freshness_guardrail",
       "status": "warning",
-      "rows": 3333,
+      "rows": 3334,
       "columns": 17,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-12-24 00:00:00",
+      "end": "2026-12-25 00:00:00",
       "note": "nulled_stale_vendor_columns=17 | max_age_days=30 | columns=external_bybit_eth_free_features_bybit_eth_funding_rate_last, external_bybit_eth_free_features_bybit_eth_funding_rate_mean, external_bybit_eth_free_features_bybit_eth_funding_settlements, external_bybit_eth_free_features_bybit_eth_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_single_open_interest_eth_last, external_bybit_eth_free_features_bybit_eth_leverage_pressure, external_bybit_eth_free_features_bybit_eth_oi_log_change_1d, external_bybit_eth_free_features_bybit_eth_funding_rate_mean_7d"
     },
     {
       "source": "macro_selection_readiness",
       "status": "ok",
-      "rows": 3333,
+      "rows": 3334,
       "columns": 12,
       "start": "2017-11-09 00:00:00",
-      "end": "2026-12-24 00:00:00",
+      "end": "2026-12-25 00:00:00",
       "note": "ready_columns=12/14 | ready_ratio=0.86 | market_context_ready=1 | missing=artemis_stablecoin_total_supply,artemis_non_sybil_users"
     }
   ]
